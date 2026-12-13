@@ -55,25 +55,64 @@ Hey! I'm **Otado**, a passionate developer who enjoys building things with code.
 
 
 
-## 🚀 Featured Projects
+
+## Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/otado-matsuda">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=otado-matsuda&repo=YOUR_REPO_NAME&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/otado-matsuda?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Projects-312e81?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
-### 💡 Other Projects
+### Other Projects
 
-| Project | Description | Technology |
-|:---|:---|:---|
-| 🧮 Simple Calculator | A calculator built with Python using match-case | Python |
-| 🎨 Front-End Designs | Modern UI experiments and web interfaces | HTML & CSS |
-| ⚡ Practice Projects | Small projects to improve programming skills | Various |
+<table width="100%" border="0">
+<tr>
+<td width="50%" valign="top">
+
+### Simple Calculator
+
+A Python calculator built using match-case.
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="32" />
+
+</td>
+<td width="50%" valign="top">
+
+### Front-End Designs
+
+Modern web interfaces built with HTML and CSS.
+
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" height="32" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Practice Projects
+
+Small experiments and programming exercises.
+
+<img src="https://skillicons.dev/icons?i=python,js&theme=dark" height="32" />
+
+</td>
+<td width="50%" valign="top">
+
+### More Coming Soon
+
+Currently exploring new ideas and technologies.
+
+<img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="32" />
+
+</td>
+</tr>
+</table>
 
 ---
+
 
 
 
