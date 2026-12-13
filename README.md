@@ -1,59 +1,134 @@
-<h1 align="center" style="color:#4CAF50;">👋 Hi, I'm Otado</h1>
 
-<p align="center">
-  Web Developer & Programmer 💻 | Started coding about 1-2 years ago 🚀
-</p>
+<!-- ========== HEADER ========== -->
 
-<hr>
+<div align="center">
 
-<h2 style="color:#2196F3;">✨ About Me</h2>
-<ul>
-  <li>🌱 Constantly learning and improving my programming skills</li>
-  <li>🎨 Passionate about designing modern and user-friendly websites</li>
-  <li>🛠 Experience with <b>Python</b> and <b>Front-end Development</b></li>
-</ul>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:312e81,100:06b6d4&text=OTADO&fontColor=ffffff&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=6366f1&strokeWidth=1" width="100%" />
 
-<h2 style="color:#FF9800;">📂 Projects</h2>
-<ul>
-  <li>🧮 Simple Calculator in Python (using <code>match-case</code>)</li>
-  <li>🌐 Front-end UI designs with HTML & CSS</li>
-  <li>⚡ Small practice projects for hands-on learning</li>
-</ul>
+<h1>Hey there! 👋 I'm Otado</h1>
 
-<h2 style="color:#9C27B0;">📫 Contact</h2>
-<p>
-  📧 Email: <a href="confusing.thing123@gmail.com">confusing.thing123@gmail.com</a><br>
-   💼 LinkedIn: <a href="www.linkedin.com/in/confusing-thing" target="_blank">LinkedIn</a>
-</p>
+<h3>💻 Web Developer | Programmer | Tech Enthusiast</h3>
 
-<hr>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=550&lines=Building+modern+web+experiences;Learning+something+new+every+day;Turning+ideas+into+code+%F0%9F%9A%80" />
 
-<h2 align="center">⚡ Languages & Tools</h2>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
+<br/>
 
-<hr>
+![Profile Views](https://komarev.com/ghpvc/?username=otado-matsuda&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS)
 
-<p align="center" style="font-size:14px;color:gray;">
-  Made with ❤️ by Otado
-</p>
+</div>
 
+---
 
-<!--
-**otado-matsuda/otado-matsuda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ========== ABOUT ========== -->
 
-Here are some ideas to get you started:
+## ✨ About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=otado-matsuda&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+Hey! I'm **Otado**, a passionate developer who enjoys building things with code.
+
+- 🚀 Started my programming journey about 1–2 years ago.
+- 💻 Constantly learning and improving my programming skills.
+- 🎨 Passionate about modern and user-friendly web design.
+- 🐍 Experienced with Python and Front-End Development.
+- 🌱 Always exploring new technologies and ideas.
+
+<br clear="right"/>
+
+---
+
+<!-- ========== TECH STACK ========== -->
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" />
+
+### Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark" />
+
+</div>
+
+---
+
+<!-- ========== PROJECTS ========== -->
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/otado-matsuda">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=otado-matsuda&repo=YOUR_REPO_NAME&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+
+</div>
+
+### 💡 Other Projects
+
+| Project | Description | Technology |
+|:---|:---|:---|
+| 🧮 Simple Calculator | A calculator built with Python using match-case | Python |
+| 🎨 Front-End Designs | Modern UI experiments and web interfaces | HTML & CSS |
+| ⚡ Practice Projects | Small projects to improve programming skills | Various |
+
+---
+
+<!-- ========== GITHUB STATS ========== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=otado-matsuda&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=otado-matsuda&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=otado-matsuda&theme=tokyo-night&hide_border=true&bg_color=0d1117" />
+
+</div>
+
+---
+
+<!-- ========== CONNECT ========== -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:confusing.thing123@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/otado-matsuda">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ========== FOOTER ========== -->
+
+<div align="center">
+
+### 💭 Developer's Mindset
+
+*"Code. Learn. Build. Repeat."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,100:06b6d4&height=100&section=footer" width="100%" />
+
+**Made with ❤️ by Otado**
+
+</div>
